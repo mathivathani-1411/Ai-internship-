@@ -1,0 +1,85 @@
+/home/gugan/Downloads/Ai Based Internship Recommendation search engine/Ai Based Internship Recommendation search engine/backend/.venv/lib/python3.13/site-packages/sklearn/base.py:463: InconsistentVersionWarning: Trying to unpickle estimator DecisionTreeClassifier from version 1.6.1 when using version 1.8.0. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+/home/gugan/Downloads/Ai Based Internship Recommendation search engine/Ai Based Internship Recommendation search engine/backend/.venv/lib/python3.13/site-packages/sklearn/base.py:463: InconsistentVersionWarning: Trying to unpickle estimator RandomForestClassifier from version 1.6.1 when using version 1.8.0. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+/home/gugan/Downloads/Ai Based Internship Recommendation search engine/Ai Based Internship Recommendation search engine/backend/.venv/lib/python3.13/site-packages/sklearn/base.py:463: InconsistentVersionWarning: Trying to unpickle estimator NearestNeighbors from version 1.6.1 when using version 1.8.0. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+/home/gugan/Downloads/Ai Based Internship Recommendation search engine/Ai Based Internship Recommendation search engine/backend/.venv/lib/python3.13/site-packages/sklearn/base.py:463: InconsistentVersionWarning: Trying to unpickle estimator TfidfTransformer from version 1.6.1 when using version 1.8.0. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+/home/gugan/Downloads/Ai Based Internship Recommendation search engine/Ai Based Internship Recommendation search engine/backend/.venv/lib/python3.13/site-packages/sklearn/base.py:463: InconsistentVersionWarning: Trying to unpickle estimator TfidfVectorizer from version 1.6.1 when using version 1.8.0. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+/home/gugan/Downloads/Ai Based Internship Recommendation search engine/Ai Based Internship Recommendation search engine/backend/.venv/lib/python3.13/site-packages/sklearn/base.py:463: InconsistentVersionWarning: Trying to unpickle estimator LabelEncoder from version 1.6.1 when using version 1.8.0. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+Starting Flask Backend with MongoDB Atlas...
+ * Serving Flask app 'app'
+ * Debug mode: on
+[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://172.17.27.77:5000
+[33mPress CTRL+C to quit[0m
+ * Restarting with stat
+/home/gugan/Downloads/Ai Based Internship Recommendation search engine/Ai Based Internship Recommendation search engine/backend/.venv/lib/python3.13/site-packages/sklearn/base.py:463: InconsistentVersionWarning: Trying to unpickle estimator DecisionTreeClassifier from version 1.6.1 when using version 1.8.0. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+/home/gugan/Downloads/Ai Based Internship Recommendation search engine/Ai Based Internship Recommendation search engine/backend/.venv/lib/python3.13/site-packages/sklearn/base.py:463: InconsistentVersionWarning: Trying to unpickle estimator RandomForestClassifier from version 1.6.1 when using version 1.8.0. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+/home/gugan/Downloads/Ai Based Internship Recommendation search engine/Ai Based Internship Recommendation search engine/backend/.venv/lib/python3.13/site-packages/sklearn/base.py:463: InconsistentVersionWarning: Trying to unpickle estimator NearestNeighbors from version 1.6.1 when using version 1.8.0. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+/home/gugan/Downloads/Ai Based Internship Recommendation search engine/Ai Based Internship Recommendation search engine/backend/.venv/lib/python3.13/site-packages/sklearn/base.py:463: InconsistentVersionWarning: Trying to unpickle estimator TfidfTransformer from version 1.6.1 when using version 1.8.0. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+/home/gugan/Downloads/Ai Based Internship Recommendation search engine/Ai Based Internship Recommendation search engine/backend/.venv/lib/python3.13/site-packages/sklearn/base.py:463: InconsistentVersionWarning: Trying to unpickle estimator TfidfVectorizer from version 1.6.1 when using version 1.8.0. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+/home/gugan/Downloads/Ai Based Internship Recommendation search engine/Ai Based Internship Recommendation search engine/backend/.venv/lib/python3.13/site-packages/sklearn/base.py:463: InconsistentVersionWarning: Trying to unpickle estimator LabelEncoder from version 1.6.1 when using version 1.8.0. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+ * Debugger is active!
+ * Debugger PIN: 123-412-308
+127.0.0.1 - - [14/Mar/2026 09:47:53] "GET /api/admin/analytics HTTP/1.1" 200 -
+127.0.0.1 - - [14/Mar/2026 09:48:51] "OPTIONS /api/auth/student/register HTTP/1.1" 200 -
+127.0.0.1 - - [14/Mar/2026 09:48:51] "[35m[1mPOST /api/auth/student/register HTTP/1.1[0m" 201 -
+127.0.0.1 - - [14/Mar/2026 09:48:51] "GET /api/student/profile/69b4e1ab24e6f14598577f35 HTTP/1.1" 200 -
+127.0.0.1 - - [14/Mar/2026 09:48:51] "GET /api/student/dashboard/69b4e1ab24e6f14598577f35 HTTP/1.1" 200 -
+127.0.0.1 - - [14/Mar/2026 09:48:51] "GET /api/student/profile/69b4e1ab24e6f14598577f35 HTTP/1.1" 200 -
+127.0.0.1 - - [14/Mar/2026 09:48:51] "GET /api/student/dashboard/69b4e1ab24e6f14598577f35 HTTP/1.1" 200 -
+127.0.0.1 - - [14/Mar/2026 09:49:01] "GET /api/student/skill-gap?studentId=69b4e1ab24e6f14598577f35 HTTP/1.1" 200 -
+127.0.0.1 - - [14/Mar/2026 09:49:01] "GET /api/student/skill-gap?studentId=69b4e1ab24e6f14598577f35 HTTP/1.1" 200 -
+/home/gugan/Downloads/Ai Based Internship Recommendation search engine/Ai Based Internship Recommendation search engine/backend/.venv/lib/python3.13/site-packages/sklearn/utils/validation.py:2691: UserWarning: X does not have valid feature names, but RandomForestClassifier was fitted with feature names
+  warnings.warn(
+127.0.0.1 - - [14/Mar/2026 09:49:02] "GET /api/student/recommendations?studentId=69b4e1ab24e6f14598577f35 HTTP/1.1" 200 -
+127.0.0.1 - - [14/Mar/2026 09:49:02] "GET /api/student/recommendations?studentId=69b4e1ab24e6f14598577f35 HTTP/1.1" 200 -
+127.0.0.1 - - [14/Mar/2026 09:49:38] "OPTIONS /api/student/ats-check HTTP/1.1" 200 -
+127.0.0.1 - - [14/Mar/2026 09:49:38] "POST /api/student/ats-check HTTP/1.1" 200 -
+127.0.0.1 - - [14/Mar/2026 09:49:38] "GET /api/student/recommendations?studentId=69b4e1ab24e6f14598577f35 HTTP/1.1" 200 -
+127.0.0.1 - - [14/Mar/2026 09:49:44] "GET /api/student/skill-gap?studentId=69b4e1ab24e6f14598577f35 HTTP/1.1" 200 -
+127.0.0.1 - - [14/Mar/2026 09:49:44] "GET /api/student/skill-gap?studentId=69b4e1ab24e6f14598577f35 HTTP/1.1" 200 -
+127.0.0.1 - - [14/Mar/2026 09:49:45] "GET /api/student/career-guidance?studentId=69b4e1ab24e6f14598577f35 HTTP/1.1" 200 -
+127.0.0.1 - - [14/Mar/2026 09:49:45] "GET /api/student/career-guidance?studentId=69b4e1ab24e6f14598577f35 HTTP/1.1" 200 -
+127.0.0.1 - - [14/Mar/2026 09:49:56] "GET /api/student/applications/69b4e1ab24e6f14598577f35 HTTP/1.1" 200 -
+127.0.0.1 - - [14/Mar/2026 09:49:56] "GET /api/student/applications/69b4e1ab24e6f14598577f35 HTTP/1.1" 200 -
+127.0.0.1 - - [14/Mar/2026 09:49:59] "GET /api/student/profile/69b4e1ab24e6f14598577f35 HTTP/1.1" 200 -
+127.0.0.1 - - [14/Mar/2026 09:49:59] "GET /api/student/profile/69b4e1ab24e6f14598577f35 HTTP/1.1" 200 -
+127.0.0.1 - - [14/Mar/2026 09:50:58] "GET /api/student/applications/69b4e1ab24e6f14598577f35 HTTP/1.1" 200 -
+127.0.0.1 - - [14/Mar/2026 09:50:58] "GET /api/student/applications/69b4e1ab24e6f14598577f35 HTTP/1.1" 200 -
+127.0.0.1 - - [14/Mar/2026 09:50:59] "GET /api/student/career-guidance?studentId=69b4e1ab24e6f14598577f35 HTTP/1.1" 200 -
+127.0.0.1 - - [14/Mar/2026 09:50:59] "GET /api/student/career-guidance?studentId=69b4e1ab24e6f14598577f35 HTTP/1.1" 200 -
+127.0.0.1 - - [14/Mar/2026 09:51:00] "GET /api/student/skill-gap?studentId=69b4e1ab24e6f14598577f35 HTTP/1.1" 200 -
+127.0.0.1 - - [14/Mar/2026 09:51:00] "GET /api/student/skill-gap?studentId=69b4e1ab24e6f14598577f35 HTTP/1.1" 200 -
+127.0.0.1 - - [14/Mar/2026 09:51:03] "GET /api/student/recommendations?studentId=69b4e1ab24e6f14598577f35 HTTP/1.1" 200 -
+127.0.0.1 - - [14/Mar/2026 09:51:03] "GET /api/student/recommendations?studentId=69b4e1ab24e6f14598577f35 HTTP/1.1" 200 -
+127.0.0.1 - - [14/Mar/2026 09:51:05] "GET /api/student/profile/69b4e1ab24e6f14598577f35 HTTP/1.1" 200 -
+127.0.0.1 - - [14/Mar/2026 09:51:05] "GET /api/student/dashboard/69b4e1ab24e6f14598577f35 HTTP/1.1" 200 -
+127.0.0.1 - - [14/Mar/2026 09:51:05] "GET /api/student/profile/69b4e1ab24e6f14598577f35 HTTP/1.1" 200 -
+127.0.0.1 - - [14/Mar/2026 09:51:05] "GET /api/student/dashboard/69b4e1ab24e6f14598577f35 HTTP/1.1" 200 -
+127.0.0.1 - - [14/Mar/2026 09:51:12] "GET /api/student/profile/69b4e1ab24e6f14598577f35 HTTP/1.1" 200 -
+127.0.0.1 - - [14/Mar/2026 09:51:12] "GET /api/student/profile/69b4e1ab24e6f14598577f35 HTTP/1.1" 200 -
